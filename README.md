@@ -2,6 +2,8 @@
 
 Sistema de treinamento de Reinforcement Learning para robôs Go2 usando Isaac Sim e CleanRL.
 
+> 📋 **Project Milestones**: See [MILESTONE.md](MILESTONE.md) for development roadmap and progress tracking.
+
 ## Estrutura do Ambiente
 
 ```
